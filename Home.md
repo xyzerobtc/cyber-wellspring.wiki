@@ -1,4 +1,4 @@
-Welcome to the cyber-wellspring wiki!
+Welcome to the cyber wellspring wiki!
 
 ## Inspiration
 
